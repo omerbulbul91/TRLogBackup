@@ -1,7 +1,7 @@
 CREATE Proc dbo.SP100_GenerateError (@ITProcName Varchar(100))
 As Begin
     Set NoCount On;
-
+--------------------------------------------
     Declare @Report Cursor;
     Declare @reference_name sysname, @cursor_name sysname, @cursor_scope SmallInt, @status SmallInt, @model SmallInt
           , @concurrency SmallInt, @scrollable SmallInt, @open_status SmallInt, @cursor_rows Int
