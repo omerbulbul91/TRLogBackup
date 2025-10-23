@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build">
+  <Sdk Name="Microsoft.Build.Sql" Version="2.0.0" />
+  <PropertyGroup>
+    <Name>TRLogBackup</Name>
+    <ProjectGuid>{14F1C597-B55A-4F26-ADED-85C1A739FED3}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <ModelCollation>1033, CI</ModelCollation>
+    <RunSqlCodeAnalysis>true</RunSqlCodeAnalysis>
+    <!--<TargetPlatform>SqlServer2022</TargetPlatform> ihtiyacına göre -->
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include=".vscode\tasks.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SqlServer.Dacpacs.Master">
+      <Version>160.0.0</Version>
+      <GeneratePathProperty>True</GeneratePathProperty>
+      <DatabaseVariableLiteralValue>master</DatabaseVariableLiteralValue>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="ErikEJ.DacFX.TSQLSmellSCA" Version="1.1.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Excluding Recover_Deleted_Data_Proc.sql from build due to known issues or pending review; see issue tracker for details. -->
+    <Build Remove="dbo\StoredProcedures\Recover_Deleted_Data_Proc.sql" />
+  </ItemGroup>
+</Project>

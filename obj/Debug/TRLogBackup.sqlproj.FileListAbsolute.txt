@@ -1,0 +1,4 @@
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\bin\Debug\TRLogBackup.dacpac
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\bin\Debug\master.dacpac
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\TRLogBac.21B020EA.Up2Date
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\TRLogBackup.sqlproj.AssemblyReference.cache

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Problems>
+  <Problem>
+    <Rule>Smells.SML047</Rule>
+    <ProblemDescription>Use of deprecated data type</ProblemDescription>
+    <SourceFile>C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\dbo\Tables\Test_Table.sql</SourceFile>
+    <Line>2</Line>
+    <Column>40</Column>
+    <Severity>Uyarı</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Smells.SML047</Rule>
+    <ProblemDescription>Use of deprecated data type</ProblemDescription>
+    <SourceFile>C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\dbo\Tables\Test_Table.sql</SourceFile>
+    <Line>3</Line>
+    <Column>40</Column>
+    <Severity>Uyarı</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Smells.SML047</Rule>
+    <ProblemDescription>Use of deprecated data type</ProblemDescription>
+    <SourceFile>C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\dbo\Tables\Test_Table.sql</SourceFile>
+    <Line>19</Line>
+    <Column>40</Column>
+    <Severity>Uyarı</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>VarChar(100) öğesinden Integer öğesine yayınlama sırasında veri kaybı oluşabilir.</ProblemDescription>
+    <SourceFile>C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\dbo\StoredProcedures\SP100_GenerateError.sql</SourceFile>
+    <Line>64</Line>
+    <Column>8</Column>
+    <Severity>Uyarı</Severity>
+  </Problem>
+</Problems>

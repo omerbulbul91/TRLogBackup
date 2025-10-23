@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wgAFg2nrVfM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ÖmerBülbül\\.nuget\\packages\\erikej.dacfx.tsqlsmellsca\\1.1.1\\erikej.dacfx.tsqlsmellsca.1.1.1.nupkg.sha512",
+    "C:\\Users\\ÖmerBülbül\\.nuget\\packages\\microsoft.sqlserver.dacpacs.master\\160.0.0\\microsoft.sqlserver.dacpacs.master.160.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
