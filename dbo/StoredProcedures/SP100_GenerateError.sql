@@ -61,7 +61,7 @@ As Begin
     Set @ErrorMessage = REPLACE(@ErrorMessage, 'Satır' + CHAR(9) + ': ' + '<-99>' + CHAR(13), '');
     Set @ErrorMessage = REPLACE(@ErrorMessage, 'Mesaj' + CHAR(9) + ': ' + CHAR(13), '');
 
-    If @ErrorNumber = '1205' Begin --
+    If @ErrorNumber = '1205' Begin ----
         Declare @DeadlockSqlMsg Xml;
 
         -- get our deadlock info FROM the VIEW
