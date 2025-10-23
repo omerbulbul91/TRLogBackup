@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj": {}
+    "c:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj": {}
   },
   "projects": {
-    "C:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj": {
+    "c:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj",
+        "projectUniqueName": "c:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj",
         "projectName": "TRLogBackup",
-        "projectPath": "C:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj",
+        "projectPath": "c:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\TRLogBackup.sqlproj",
         "packagesPath": "C:\\Users\\ÖmerBülbül\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\obj\\",
+        "outputPath": "c:\\Users\\ÖmerBülbül\\source\\VsCodeRepos\\TRLogBackup\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages",

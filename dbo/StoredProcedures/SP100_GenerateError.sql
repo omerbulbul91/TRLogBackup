@@ -35,7 +35,7 @@ As Begin
         Rollback Transaction;
 
     Declare @ErrorMessage NVarchar(4000), @ErrorSeverity Int, @ErrorState Int, @ErrorProc NVarchar(126), @ErrorLine Int
-          , @ErrorNumber Varchar(100), @NativeErrorNumber Varchar(10);
+          , @ErrorNumber INT, @NativeErrorNumber Varchar(10);
 
     Select  @ErrorProc = ISNULL(ERROR_PROCEDURE(), 'Unknown Procedure'), @ErrorSeverity = 16
           , @ErrorState = ERROR_STATE(), @ErrorLine = ERROR_LINE(), @ErrorNumber = ERROR_NUMBER();
@@ -53,15 +53,17 @@ As Begin
     If @ErrorState = 0
         Set @ErrorState = 1;
 
-    Select  @ErrorMessage = CHAR(13) + N'Konum' + CHAR(9) + N': ' + @ErrorProc + CHAR(13) + N'Satır' + CHAR(9) + N': '
-                            + N'<' + CAST(@ErrorLine As Varchar(5)) + N'>' + CHAR(13) + N'Mesaj' + CHAR(9) + N': '
-                            + @NativeErrorNumber + ERROR_MESSAGE();
+    -- Sayıları önce NVARCHAR’a çevirerek birleştirin
+    SET @ErrorMessage =
+        N'<' + CONVERT(nvarchar(5), @ErrorLine) + N'>' + CHAR(13) +
+        N'Mesaj' + CHAR(9) + N': ' +
+        CONVERT(nvarchar(10), @NativeErrorNumber) + ERROR_MESSAGE();
 
     -- . Boş Olan Mesajların ve bunlara ait Char(13) lerin silinmesi.
     Set @ErrorMessage = REPLACE(@ErrorMessage, 'Satır' + CHAR(9) + ': ' + '<-99>' + CHAR(13), '');
     Set @ErrorMessage = REPLACE(@ErrorMessage, 'Mesaj' + CHAR(9) + ': ' + CHAR(13), '');
 
-    If @ErrorNumber = '1205' Begin --
+    If @ErrorNumber = 1205 Begin
         Declare @DeadlockSqlMsg Xml;
 
         -- get our deadlock info FROM the VIEW
