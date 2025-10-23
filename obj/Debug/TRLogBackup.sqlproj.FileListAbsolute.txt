@@ -2,3 +2,7 @@ C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\bin\Debug\TRLogBackup.dacp
 C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\bin\Debug\master.dacpac
 C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\TRLogBac.21B020EA.Up2Date
 C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\TRLogBackup.sqlproj.AssemblyReference.cache
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\Model.xml
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\refactor.xml
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\postdeploy.sql
+C:\Users\ÖmerBülbül\source\VsCodeRepos\TRLogBackup\obj\Debug\predeploy.sql
